@@ -9,9 +9,9 @@
 * [React Enlightenment](https://www.reactenlightenment.com/) [read]
 * [ReactJS For Stupid People](http://blog.andrewray.me/reactjs-for-stupid-people/) [read]
 * [REACT FOR BEGINNERS](https://reactforbeginners.com/) [watch]
-* [Complete Introduction to React (feat. Redux and React Router)](https://frontendmasters.com/courses/react-intro/) [watch]
+* [Complete Introduction to React (feat. Redux and React Router)](https://master.dev/courses/react-intro/) [watch]
 * [React In-depth: An exploration of UI development](https://www.gitbook.com/book/developmentarc/react-indepth/details) [read]
-* [Complete Intro to React v2 (feat. Router v4 and Redux)](https://frontendmasters.com/courses/complete-intro-react/) [watch][$]
+* [Complete Intro to React v2 (feat. Router v4 and Redux)](https://master.dev/courses/complete-intro-react/) [watch][$]
   * [Welcome to A Complete Intro to React](https://btholt.github.io/complete-intro-to-react/all.html) [read]
 * [Build Your First Production Quality React App](https://egghead.io/courses/build-your-first-production-quality-react-app) [watch][$]
 

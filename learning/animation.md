@@ -2,10 +2,10 @@
 
 ##### General Learning:
 
-* [Advanced SVG Animation](https://frontendmasters.com/courses/svg-animation/) [$][watch]
+* [Advanced SVG Animation](https://master.dev/courses/svg-animation/) [$][watch]
 * [Adventures in Web Animations](https://www.codeschool.com/courses/adventures-in-web-animations) [$][watch]
 * [Animating With Snap.svg](https://webdesign.tutsplus.com/courses/animating-with-snapsvg) [$][watch]
-* [Animation in CSS3 and HTML5](https://frontendmasters.com/courses/animation-storytelling-html5-css3/) [$][watch]
+* [Animation in CSS3 and HTML5](https://master.dev/courses/animation-storytelling-html5-css3/) [$][watch]
 * [Create Animations in CSS](http://www.kirupa.com/css_animations/index.htm) [read & watch]
 * [CSS Animation in the Real World](https://webdesign.tutsplus.com/courses/css-animation-in-the-real-world) [$][watch]
 * [Foundation HTML5 Animation with JavaScript](http://www.amazon.com/Foundation-HTML5-Animation-JavaScript-Lamberta/dp/1430236655/ref=sr_1_3) [$][read]

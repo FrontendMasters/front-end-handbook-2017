@@ -37,7 +37,7 @@ Liken to constructing a house, one might consider HTML the framing and CSS to be
 * [CSS Selectors from CSS4 till CSS1](http://css4-selectors.com/selectors/) [read]
 * [CSS Secrets: Better Solutions to Everyday Web Design Problems](https://www.amazon.com/CSS-Secrets-Solutions-Everyday-Problems/dp/1449372635/?&_encoding=UTF8&tag=frontend-handbook-20&linkCode=ur2&linkId=40a9480c18839b4b2ea798aa2afafd0e&camp=1789&creative=9325) [read][$]
 * [CSS3](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS3) [read]
-* [CSS3 In-Depth](https://frontendmasters.com/courses/css3-in-depth/) [watch][$]
+* [CSS3 In-Depth](https://master.dev/courses/css3-in-depth/) [watch][$]
 * [What the Flexbox?! A Simple, Free 20 Video Course That Will Help You Master CSS Flexbox](http://flexbox.io/) [watch]
 
 ##### References/Docs:
@@ -75,7 +75,7 @@ Liken to constructing a house, one might consider HTML the framing and CSS to be
 * [ITCSS](https://www.xfive.co/blog/itcss-scalable-maintainable-css-architecture/)
 * [OOCSS](http://oocss.org/) [read]
 * [SMACSS](https://smacss.com/) [read][$]
-  * [Scalable Modular Architecture for CSS (SMACSS)](https://frontendmasters.com/courses/smacss/) [watch][$]
+  * [Scalable Modular Architecture for CSS (SMACSS)](https://master.dev/courses/smacss/) [watch][$]
 * [SUIT CSS](http://suitcss.github.io)
 * [rscss](http://rscss.io/)
 

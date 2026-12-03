@@ -3,7 +3,7 @@
 ##### Webpack:
 
 * [Webpack](https://webpack.js.org/)
-* [Webpack Deep Dive](https://frontendmasters.com/courses/webpack/)  [read]
+* [Webpack Deep Dive](https://master.dev/courses/webpack/)  [read]
 * [Webpack Fundamentals](http://www.pluralsight.com/courses/webpack-fundamentals) [watch][$]
 * [Survivejs.com Webpack Book](https://survivejs.com/webpack/introduction/)  [read]
 

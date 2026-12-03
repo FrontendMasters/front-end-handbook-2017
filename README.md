@@ -1,11 +1,11 @@
 
-# AVAILABLE NOW: [Front-End Developer Handbook 2019](https://frontendmasters.com/books/front-end-handbook/2019/)
+# AVAILABLE NOW: [Front-End Developer Handbook 2019](https://master.dev/guides/front-end-handbook/2019/)
 
 ***
 
 ### Front-End Developer Handbook 2017
 
-Written by [Cody Lindley](http://codylindley.com/) sponsored by — [Frontend Masters](https://frontendmasters.com/)
+Written by [Cody Lindley](http://codylindley.com/) sponsored by — [Frontend Masters](https://master.dev/)
 
 ![](cover.jpg)
 
@@ -37,7 +37,7 @@ Part three briefly explains and identifies tools of the trade.
 
 **Read Online**:
 
-* [https://frontendmasters.com/books/front-end-handbook/2017/](https://frontendmasters.com/books/front-end-handbook/2017/)
+* [https://master.dev/guides/front-end-handbook/2017/](https://master.dev/guides/front-end-handbook/2017/)
 
 **Download a .pdf, .epub, or .mobi File From**:
 
