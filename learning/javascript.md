@@ -29,7 +29,7 @@
 * [Exploring ES6](http://exploringjs.com/es6.html) [read]
 * [You Don't Know JS: ES6 & Beyond](https://github.com/getify/You-Dont-Know-JS/blob/master/es6%20&%20beyond/README.md#you-dont-know-js-es6--beyond) [read]
 * [Understanding ECMAScript 6: The Definitive Guide for JavaScript Developers](https://www.amazon.com/Understanding-ECMAScript-Definitive-JavaScript-Developers/dp/1593277571/ref=as_li_ss_tl?&_encoding=UTF8&tag=fronenddevejo-20&linkCode=ur2&linkId=1ca4f5f23b42aeadad0990ab3bf91ca7&camp=1789&creative=9325) [read]
-* [ES6: The Right Parts](https://frontendmasters.com/courses/es6-right-parts/) [watch][$]
+* [ES6: The Right Parts](https://master.dev/courses/es6-right-parts/) [watch][$]
 * [Exploring ES2016 and ES2017](http://exploringjs.com/es2016-es2017.html) [read]
 * [JavaScript Regular Expression Enlightenment](http://codylindley.com/techpro/2013_05_14__javascript-regular-expression-/) [read]
 * [Using Regular Expressions](http://www.lynda.com/Regular-Expressions-tutorials/Using-Regular-Expressions/85870-2.html) [watch][$]
@@ -46,8 +46,8 @@
 * [Functional Programming in JavaScript: How to improve your JavaScript programs using functional techniques](https://www.amazon.com/Functional-Programming-JavaScript-functional-techniques/dp/1617292826/ref=sr_1_1?&_encoding=UTF8&tag=fronenddevejo-20&linkCode=ur2&linkId=dcc6b0cb7de57fa841f1b178d2d54b9d&camp=1789&creative=9325) [read]
 * [Mostly adequate guide to FP (in javascript)](https://drboolean.gitbooks.io/mostly-adequate-guide/content/) [read]
 * [JavaScript Allongé](https://leanpub.com/javascriptallongesix) [read][$]
-* [Hardcore Functional Programming in JavaScript](https://frontendmasters.com/courses/functional-javascript/) [watch][$]
-* [Functional-Lite JavaScript](https://frontendmasters.com/courses/functional-js-lite/) [watch][$]
+* [Hardcore Functional Programming in JavaScript](https://master.dev/courses/functional-javascript/) [watch][$]
+* [Functional-Lite JavaScript](https://master.dev/courses/functional-js-lite/) [watch][$]
 
 ##### References/Docs:
 
@@ -98,9 +98,9 @@
 * [The Principles of Object-Oriented JavaScript](http://www.amazon.com/gp/product/1593275404/ref=as_li_tl?ie=UTF8&camp=1789&creative=390957&creativeASIN=1593275404&linkCode=as2&tag=fronenddevejo-20&linkId=NQTZVDOIMJRGMAQM) [read][$]
 * [JavaScript Modules](http://jsmodules.io/cjs.html) [read]
 * [Functional JavaScript: Introducing Functional Programming with Underscore.js](http://www.amazon.com/gp/product/1449360726/ref=as_li_tl?ie=UTF8&camp=1789&creative=390957&creativeASIN=1449360726&linkCode=as2&tag=fronenddevejo-20&linkId=BDQC3FTEB3YXTYCK) [read][$]
-* [The Good Parts of JavaScript and the Web](https://frontendmasters.com/courses/good-parts-javascript-web/) [watch][$]
+* [The Good Parts of JavaScript and the Web](https://master.dev/courses/good-parts-javascript-web/) [watch][$]
 * [High Performance JavaScript (Build Faster Web Application Interfaces)](http://www.amazon.com/Performance-JavaScript-Faster-Application-Interfaces/dp/059680279X/ref=sr_1_1) [read][$]
-* [Advanced JavaScript](https://frontendmasters.com/courses/advanced-javascript/) [watch][$]
+* [Advanced JavaScript](https://master.dev/courses/advanced-javascript/) [watch][$]
 
 
 
